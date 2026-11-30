@@ -165,6 +165,15 @@ export function CommandPalette({
         icon: 'external',
         run: () => window.open(PROFILE.links.huggingface, '_blank', 'noopener,noreferrer'),
       },
+      {
+        id: 'act-linkedin',
+        group: 'Actions',
+        label: 'Open LinkedIn Profile',
+        meta: 'External',
+        keywords: 'linkedin profile social network career',
+        icon: 'external',
+        run: () => window.open(PROFILE.links.linkedin, '_blank', 'noopener,noreferrer'),
+      },
     ]
 
     const talkItems: PaletteItem[] = TALKS.map((talk) => ({

@@ -6,6 +6,7 @@ import {
   Copy,
   FileText,
   Github,
+  Linkedin,
   Mail,
   MapPin,
 } from 'lucide-react'
@@ -104,6 +105,17 @@ export function Hero() {
             >
               <span className="font-mono-tech text-[11px] font-semibold text-amber-500">HF</span>
               Hugging Face
+              <ArrowUpRight className="h-3 w-3 text-[var(--ink-muted)]" />
+            </a>
+
+            <a
+              href={PROFILE.links.linkedin}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-surface)] px-3.5 py-2 text-xs font-medium text-[var(--ink-primary)] transition-colors hover:border-[var(--border-strong)]"
+            >
+              <Linkedin className="h-3.5 w-3.5 text-[#0A66C2]" />
+              LinkedIn
               <ArrowUpRight className="h-3 w-3 text-[var(--ink-muted)]" />
             </a>
 

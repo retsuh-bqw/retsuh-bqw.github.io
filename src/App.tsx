@@ -119,6 +119,14 @@ export function App() {
             >
               Hugging Face
             </a>
+            <a
+              href={PROFILE.links.linkedin}
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-[var(--ink-primary)]"
+            >
+              LinkedIn
+            </a>
             <button
               type="button"
               onClick={() => setPaletteOpen(true)}

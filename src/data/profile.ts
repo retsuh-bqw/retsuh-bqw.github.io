@@ -137,6 +137,7 @@ export const PROFILE = {
     scholar: 'https://scholar.google.com/citations?user=-JCRysgAAAAJ',
     github: 'https://github.com/retsuh-bqw',
     huggingface: 'https://huggingface.co/qwbu',
+    linkedin: 'https://www.linkedin.com/in/qingwen-bu-327a62288/',
     opendrivelab: 'https://opendrivelab.com',
     cv: '', // Drop your CV PDF into public/cv.pdf and set './cv.pdf'
   },
