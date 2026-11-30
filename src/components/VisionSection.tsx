@@ -1,7 +1,9 @@
-import { ArrowUpRight, Compass, Layers } from 'lucide-react'
+import { ArrowLeftRight, ArrowUpRight, Compass, Cpu, Layers, Sparkles } from 'lucide-react'
 import { RESEARCH_VISION } from '../data/profile'
 
 export function VisionSection() {
+  const { agenticDualSystem } = RESEARCH_VISION
+
   return (
     <section
       id="vision"
@@ -17,8 +19,86 @@ export function VisionSection() {
         {RESEARCH_VISION.thesis}
       </p>
 
-      {/* Empirical Foundation: High-level ByteDance Seed / Human-Robot Co-training */}
+      {/* Agentic Dual-System Block: System 2 (Agent) <-> Omni-Modal System 1 */}
       <div className="mt-7 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] p-5 sm:p-6">
+        <div className="flex flex-wrap items-center gap-2 font-mono-tech text-[11px] font-medium text-[var(--accent)]">
+          <Sparkles className="h-3.5 w-3.5" />
+          <span>{agenticDualSystem.label}</span>
+        </div>
+        <h3 className="mt-2 text-base font-semibold text-[var(--ink-primary)]">
+          {agenticDualSystem.title}
+        </h3>
+        <p className="mt-1.5 max-w-4xl text-sm leading-relaxed text-[var(--ink-secondary)]">
+          {agenticDualSystem.summary}
+        </p>
+
+        <div className="mt-5 grid grid-cols-1 items-stretch gap-3 lg:grid-cols-11">
+          {/* System 2 Card */}
+          <div className="flex flex-col justify-between rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-subtle)]/60 p-4 lg:col-span-5">
+            <div>
+              <div className="flex items-center justify-between gap-2">
+                <span className="inline-flex items-center rounded-full border border-indigo-300/80 bg-indigo-50/90 px-2.5 py-0.5 font-mono-tech text-[10px] font-semibold uppercase tracking-wider text-indigo-700 dark:border-indigo-800/80 dark:bg-indigo-950/50 dark:text-indigo-300">
+                  {agenticDualSystem.system2.tag}
+                </span>
+                <span className="font-mono-tech text-[10.5px] text-[var(--ink-muted)]">
+                  {agenticDualSystem.system2.cadence}
+                </span>
+              </div>
+              <h4 className="mt-2.5 text-sm font-semibold text-[var(--ink-primary)]">
+                {agenticDualSystem.system2.title}
+              </h4>
+              <ul className="mt-2.5 space-y-1.5 text-xs leading-relaxed text-[var(--ink-secondary)]">
+                {agenticDualSystem.system2.points.map((pt, i) => (
+                  <li key={i} className="flex items-start gap-2">
+                    <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-indigo-500" />
+                    <span>{pt}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          {/* Bidirectional Interface Bridge */}
+          <div className="flex flex-row items-center justify-center gap-2 py-1 lg:col-span-1 lg:flex-col">
+            <div className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-[var(--accent)]/40 bg-[var(--accent-soft)] text-[var(--accent)]">
+              <ArrowLeftRight className="h-3.5 w-3.5 lg:rotate-0" />
+            </div>
+            <span className="text-center font-mono-tech text-[9.5px] uppercase leading-tight tracking-wider text-[var(--ink-muted)]">
+              Omni-Modal
+              <br className="hidden lg:inline" /> Interface
+            </span>
+          </div>
+
+          {/* System 1 Card */}
+          <div className="flex flex-col justify-between rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-subtle)]/60 p-4 lg:col-span-5">
+            <div>
+              <div className="flex items-center justify-between gap-2">
+                <span className="inline-flex items-center rounded-full border border-teal-300/80 bg-teal-50/90 px-2.5 py-0.5 font-mono-tech text-[10px] font-semibold uppercase tracking-wider text-teal-700 dark:border-teal-800/80 dark:bg-teal-950/50 dark:text-teal-300">
+                  {agenticDualSystem.system1.tag}
+                </span>
+                <span className="font-mono-tech text-[10.5px] text-[var(--ink-muted)]">
+                  {agenticDualSystem.system1.cadence}
+                </span>
+              </div>
+              <h4 className="mt-2.5 flex items-center gap-1.5 text-sm font-semibold text-[var(--ink-primary)]">
+                <Cpu className="h-3.5 w-3.5 shrink-0 text-[var(--pillar-control)]" />
+                <span>{agenticDualSystem.system1.title}</span>
+              </h4>
+              <ul className="mt-2.5 space-y-1.5 text-xs leading-relaxed text-[var(--ink-secondary)]">
+                {agenticDualSystem.system1.points.map((pt, i) => (
+                  <li key={i} className="flex items-start gap-2">
+                    <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-teal-500" />
+                    <span>{pt}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Empirical Foundation: High-level ByteDance Seed / Human-Robot Co-training */}
+      <div className="mt-5 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] p-5 sm:p-6">
         <div className="flex flex-wrap items-center gap-2 font-mono-tech text-[11px] font-medium text-[var(--accent)]">
           <Layers className="h-3.5 w-3.5" />
           <span>{RESEARCH_VISION.egonomyHighlight.label}</span>
@@ -69,8 +149,8 @@ export function VisionSection() {
         </div>
       </div>
 
-      {/* Three Scientific Questions Grid */}
-      <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-3">
+      {/* Four Scientific Questions Grid */}
+      <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2">
         {RESEARCH_VISION.questions.map((q) => (
           <div
             key={q.index}

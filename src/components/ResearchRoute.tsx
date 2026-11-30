@@ -185,9 +185,9 @@ export function ResearchRoute({ onJumpToPublication }: ResearchRouteProps) {
 
         {/* Interactive SVG Graph Container */}
         <div className="overflow-x-auto rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)]">
-          <div className="swiss-grid-bg min-w-[820px] p-3 sm:p-5">
+          <div className="swiss-grid-bg min-w-[860px] p-3 sm:p-5">
             <svg
-              viewBox="0 0 1044 404"
+              viewBox="0 0 1076 404"
               className="h-auto w-full select-none"
               role="img"
               aria-label="Interactive Research Lineage Graph across Data, Model, and Control pillars"
@@ -212,7 +212,7 @@ export function ResearchRoute({ onJumpToPublication }: ResearchRouteProps) {
                 { x: 298, label: '2024 · FOUNDATIONS' },
                 { x: 526, label: '2025 · UNIFICATION' },
                 { x: 754, label: '2026 · WHOLE-BODY' },
-                { x: 948, label: 'NEXT HORIZON' },
+                { x: 964, label: 'NEXT HORIZON' },
               ].map((col) => (
                 <g key={col.label}>
                   <line
@@ -271,8 +271,8 @@ export function ResearchRoute({ onJumpToPublication }: ResearchRouteProps) {
                 const toNode = nodeMap.get(edge.to)
                 if (!fromNode || !toNode) return null
 
-                const fromW = fromNode.id === 'vision' ? 156 : NODE_W
-                const toW = toNode.id === 'vision' ? 156 : NODE_W
+                const fromW = fromNode.id === 'vision' ? 196 : NODE_W
+                const toW = toNode.id === 'vision' ? 196 : NODE_W
                 const startX = fromNode.x + fromW / 2 - 4
                 const endX = toNode.x - toW / 2 + 4
                 const path = buildEdgePath(
@@ -320,7 +320,7 @@ export function ResearchRoute({ onJumpToPublication }: ResearchRouteProps) {
                 const isSelected = node.id === selectedNodeId
                 const isHovered = node.id === hoveredNodeId
                 const color = getPillarStroke(node.pillar)
-                const width = node.id === 'vision' ? 156 : NODE_W
+                const width = node.id === 'vision' ? 196 : NODE_W
                 const x = node.x - width / 2
                 const y = node.y - NODE_H / 2
 

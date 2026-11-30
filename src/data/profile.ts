@@ -420,20 +420,20 @@ export const GRAPH_NODES: GraphNode[] = [
     ],
   },
 
-  // Converging Future Vision (far right, x=948, y=202)
+  // Converging Future Vision (far right, x=964, y=202)
   {
     id: 'vision',
-    label: 'Whole-Body AI',
+    label: 'Whole-Body Intelligence',
     sublabel: '2026 → Future',
     year: 'Next',
     pillar: 'vision',
-    x: 948,
+    x: 964,
     y: 202,
     role: 'Ongoing Vision',
     thesis:
-      'Scaling human-centric video data as the "internet corpus" for generalist whole-body humanoid foundation models.',
+      'Pairing human-data-scaled, omni-modal instruction-following System 1 policies with frontier agentic System 2 reasoning for generalizable whole-body robotics.',
     takeaway:
-      'Converging scalable egocentric data infrastructure, unified cross-embodiment pretraining, and agile whole-body control.',
+      'Converging scalable egocentric data infrastructure, omni-modal physical execution (S1), and long-horizon agentic orchestration (S2).',
     metrics: 'HKU Ph.D. & Archon Robotics',
     isMilestone: true,
   },
@@ -862,14 +862,40 @@ export const PUBLICATIONS: Publication[] = [
 
 export const RESEARCH_VISION = {
   eyebrow: 'Research Vision · Ongoing Direction',
-  title: 'Whole-Body Intelligence with Human-Centric Data as the Scaling Engine',
+  title: 'From Human-Centric Scaling to Agentic Whole-Body Intelligence',
   thesis:
-    'While VLAs have unlocked impressive tabletop manipulation, real-world humanoid robots must seamlessly walk, adjust posture, and manipulate across large spaces. Teleoperating full-body humanoids at foundation-model scale is fundamentally bottlenecked — human egocentric video is the natural "internet corpus" for physical intelligence.',
+    'Frontier reasoning models are rapidly acquiring long-horizon planning, self-correction, and native robot-use capabilities — yet physical deployment remains bottlenecked by costly teleoperation and narrow low-level policies. My vision bridges both ends: scaling human-centric video data as the foundation for an omni-modal instruction-following System 1, paired with an agentic System 2 for generalizable, real-time whole-body robotics.',
   egonomyHighlight: {
     label: 'Empirical Foundation · ByteDance Seed (2025–2026)',
     title: 'Scaling & Transferability Laws of Human-Robot Co-Training',
     summary:
       'Built large-scale egocentric human data pipelines (100K+ hrs) and empirically characterized human-robot co-training scaling laws across diverse action representations — observing predictable performance gains with human data diversity, multi-axis transfer (spatial, semantic, object, and scene generalization), and emergent rapid skill acquisition.',
+  },
+  agenticDualSystem: {
+    label: 'Target Architecture · Agentic Dual-System',
+    title: 'Omni-Modal System 1 × Agentic System 2',
+    summary:
+      'Extending the fast-slow synergy pioneered in RoboDual and CLOVER into the era of frontier reasoning agents: decoupling deliberate open-world agency from high-frequency, omni-modal physical execution.',
+    system2: {
+      tag: 'System 2 · Agent',
+      title: 'Frontier Reasoning & Agentic Orchestration',
+      cadence: 'Deliberative · Long-Horizon',
+      points: [
+        'Chain-of-thought task decomposition, open-world physical reasoning, and autonomous failure recovery',
+        'Native robot-use planning & verification without brittle task-specific harnesses',
+        'Synthesizes rich multimodal directives (language, goal frames, spatial cues) rather than raw motor torques',
+      ],
+    },
+    system1: {
+      tag: 'System 1 · Physical Executor',
+      title: 'Omni-Modal Instruction-Following Whole-Body Policy',
+      cadence: 'Real-Time · High-Frequency',
+      points: [
+        'Follows omni-modal prompts seamlessly — natural language, visual goals, human video demos, spatial keypoints, and latent actions',
+        'Pretrained on web-scale human video + cross-embodiment corpora for broad zero-shot motor generalization',
+        'Executes agile, contact-rich whole-body loco-manipulation via unified latent VLA + RL control',
+      ],
+    },
   },
   questions: [
     {
@@ -880,18 +906,24 @@ export const RESEARCH_VISION = {
     },
     {
       index: '02',
-      title: 'Unified Locomotion & Manipulation Learning',
+      title: 'Omni-Modal Instruction-Following System 1',
       description:
-        'Jointly pretraining upper-body dexterity and lower-body mobility rather than stitching brittle modular pipelines.',
+        'Designing a unified motor interface that natively grounds text, visual sub-goals, human video prompts, and spatial trajectories into reactive whole-body action.',
     },
     {
       index: '03',
+      title: 'Agentic System 2 × System 1 Synergy',
+      description:
+        'Connecting frontier reasoning agents with fast, generalizable S1 executors via structured omni-modal interfaces and closed-loop visual feedback.',
+    },
+    {
+      index: '04',
       title: 'Scaling Laws & Data-Centric Feedback Loops',
       description:
         'Quantifying optimal human-to-robot co-training mixtures and closing the loop from real-world evaluation back to targeted data collection.',
     },
   ],
-  motto: 'Turning every human action into a lesson for generalist robots.',
+  motto: 'Turning every human action into a lesson for generalist, agentic robots.',
 }
 
 export const EXPERIENCES: ExperienceItem[] = [
