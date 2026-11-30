@@ -887,9 +887,9 @@ export const RESEARCH_VISION = {
       ],
     },
     system1: {
-      tag: 'System 1 · Physical Executor',
+      tag: 'System 1 · Executor',
       title: 'Omni-Modal Instruction-Following Whole-Body Policy',
-      cadence: 'Real-Time · High-Frequency',
+      cadence: 'Real-Time · High-Freq',
       points: [
         'Follows omni-modal prompts seamlessly — natural language, visual goals, human video demos, spatial keypoints, and latent actions',
         'Pretrained on web-scale human video + cross-embodiment corpora for broad zero-shot motor generalization',
