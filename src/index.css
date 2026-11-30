@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-canvas: #faf9f7;
+    --bg-surface: #ffffff;
+    --bg-subtle: #f3f2ee;
+    --border-hairline: #e5e3dc;
+    --border-strong: #cfccc2;
+    --ink-primary: #111214;
+    --ink-secondary: #484d57;
+    --ink-muted: #767c87;
+    --accent: #2563eb;
+    --accent-soft: rgba(37, 99, 235, 0.08);
+    --pillar-data: #0284c7;
+    --pillar-model: #2563eb;
+    --pillar-control: #0d9488;
+    --pillar-origin: #64748b;
+    --pillar-vision: #4f46e5;
+  }
+
+  .dark {
+    --bg-canvas: #0b0c0f;
+    --bg-surface: #12141a;
+    --bg-subtle: #181b23;
+    --border-hairline: #232733;
+    --border-strong: #363c4d;
+    --ink-primary: #f3f4f7;
+    --ink-secondary: #a1a8b6;
+    --ink-muted: #6e7687;
+    --accent: #3b82f6;
+    --accent-soft: rgba(59, 130, 246, 0.14);
+    --pillar-data: #38bdf8;
+    --pillar-model: #60a5fa;
+    --pillar-control: #2dd4bf;
+    --pillar-origin: #94a3b8;
+    --pillar-vision: #818cf8;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Instrument Sans', 'Inter', -apple-system, sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  ::selection {
+    background-color: rgba(37, 99, 235, 0.18);
+    color: var(--ink-primary);
+  }
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.swiss-grid-bg {
+  background-image: radial-gradient(circle, var(--border-strong) 0.9px, transparent 0.9px);
+  background-size: 20px 20px;
+}
+
+@keyframes flowDash {
+  to {
+    stroke-dashoffset: -28;
+  }
+}
+
+.edge-flow {
+  stroke-dasharray: 6 8;
+  animation: flowDash 1.1s linear infinite;
+}
+
+@keyframes subtlePulse {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.06);
+  }
+}
+
+.node-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: subtlePulse 2.8s ease-in-out infinite;
+}
+
+@keyframes flashRing {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.42);
+  }
+  70% {
+    box-shadow: 0 0 0 8px rgba(37, 99, 235, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 99, 235, 0);
+  }
+}
+
+.highlight-flash {
+  animation: flashRing 1.3s ease-out;
+}
