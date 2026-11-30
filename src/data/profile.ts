@@ -590,6 +590,7 @@ export const PUBLICATIONS: Publication[] = [
       paper: 'https://arxiv.org/abs/2503.06669',
       code: 'https://github.com/OpenDriveLab/AgiBot-World',
       project: 'https://agibot-world.com',
+      video: 'https://event.baai.ac.cn/activities/893',
     },
     bibtex: `@inproceedings{bu2025agibot,
   title     = {AgiBot World Colosseo: A Large-Scale Manipulation Platform for Scalable and Intelligent Embodied Systems},
@@ -1091,6 +1092,19 @@ export const TALKS: TalkItem[] = [
     videoUrl: 'https://www.bilibili.com/video/BV1fSM6zSEui',
     eventUrl: 'https://lumina-embodied.ai/talks',
     publicationId: 'univla',
+  },
+  {
+    id: 'baai-talk-277-agibot',
+    title: 'AgiBot World: Ushering in a New Era of Robotic Manipulation',
+    nativeTitle: '【智源Talk 第277期】AgiBot World：开启机器人操作新纪元',
+    venue: 'BAAI (北京智源研究院) · BAAI Talk Ep. 277',
+    date: 'Mar 2025',
+    platform: 'BAAI Live',
+    duration: '60 min',
+    summary:
+      'Invited talk presenting the million-trajectory AgiBot World Colosseo manipulation platform, Genie Operator-1 (GO-1) ViLLA architecture, and scaling benchmarks.',
+    videoUrl: 'https://event.baai.ac.cn/activities/893',
+    publicationId: 'agibot-world',
   },
   {
     id: 'synced-manipulation',
