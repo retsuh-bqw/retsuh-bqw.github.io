@@ -1029,7 +1029,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     id: 'hkust',
     period: 'Jan 2023 — Aug 2023',
     role: 'Research Assistant · Scene Text Detection',
-    org: 'HKUST',
+    org: 'The Hong Kong University of Science and Technology (HKUST)',
     logo: './images/logos/hkust.svg',
     location: 'Hong Kong',
     advisor: 'Supervisor: Dr. Sungrae Park',
