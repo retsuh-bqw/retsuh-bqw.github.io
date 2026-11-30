@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Award, Briefcase, GraduationCap, ShieldCheck } from 'lucide-react'
+import { ArrowUpRight, Award, Briefcase, GraduationCap, ShieldCheck } from 'lucide-react'
 import { ACADEMIC_SERVICE, EXPERIENCES, HONORS } from '../data/profile'
 
 export function ExperienceAndService() {
@@ -93,15 +93,28 @@ export function ExperienceAndService() {
                   ))}
                 </ul>
 
-                {item.tags && item.tags.length > 0 && (
-                  <div className="mt-2.5 flex flex-wrap gap-1.5">
-                    {item.tags.map((tag) => (
+                {((item.tags && item.tags.length > 0) ||
+                  (item.links && item.links.length > 0)) && (
+                  <div className="mt-2.5 flex flex-wrap items-center gap-1.5">
+                    {item.tags?.map((tag) => (
                       <span
                         key={tag}
                         className="rounded-md border border-[var(--border-hairline)] bg-[var(--bg-subtle)] px-2 py-0.5 font-mono-tech text-[10px] text-[var(--ink-secondary)]"
                       >
                         {tag}
                       </span>
+                    ))}
+                    {item.links?.map((link) => (
+                      <a
+                        key={link.url}
+                        href={link.url}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-1 rounded-md border border-[var(--accent)]/40 bg-[var(--accent-soft)] px-2 py-0.5 font-mono-tech text-[10px] font-medium text-[var(--accent)] transition-opacity hover:opacity-85"
+                      >
+                        {link.label}
+                        <ArrowUpRight className="h-2.5 w-2.5" />
+                      </a>
                     ))}
                   </div>
                 )}

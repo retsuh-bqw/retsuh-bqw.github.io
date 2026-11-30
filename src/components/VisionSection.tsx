@@ -1,8 +1,8 @@
-import { ArrowLeftRight, ArrowUpRight, Compass, Cpu, Layers, Sparkles } from 'lucide-react'
+import { ArrowLeftRight, ArrowUpRight, BookOpen, Compass, Cpu, Layers, Sparkles } from 'lucide-react'
 import { RESEARCH_VISION } from '../data/profile'
 
 export function VisionSection() {
-  const { agenticDualSystem } = RESEARCH_VISION
+  const { agenticDualSystem, archonBlog } = RESEARCH_VISION
 
   return (
     <section
@@ -94,6 +94,58 @@ export function VisionSection() {
               </ul>
             </div>
           </div>
+        </div>
+      </div>
+
+      {/* Featured Technical Blog: Archon Robotics — Experience, Engineered */}
+      <div className="mt-5 rounded-xl border border-[var(--border-hairline)] bg-[var(--bg-surface)] p-5 sm:p-6">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
+          <div>
+            <div className="flex flex-wrap items-center gap-2 font-mono-tech text-[11px] font-medium text-[var(--accent)]">
+              <BookOpen className="h-3.5 w-3.5" />
+              <span>{archonBlog.label}</span>
+            </div>
+            <h3 className="mt-2 text-base font-semibold leading-snug text-[var(--ink-primary)]">
+              <a
+                href={archonBlog.url}
+                target="_blank"
+                rel="noreferrer"
+                className="transition-colors hover:text-[var(--accent)]"
+              >
+                {archonBlog.title}
+              </a>
+            </h3>
+          </div>
+
+          <a
+            href={archonBlog.url}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex shrink-0 items-center gap-1.5 self-start rounded-md bg-[var(--ink-primary)] px-3 py-1.5 font-mono-tech text-[11px] font-medium text-[var(--bg-canvas)] transition-opacity hover:opacity-88"
+          >
+            Read Blog
+            <ArrowUpRight className="h-3.5 w-3.5" />
+          </a>
+        </div>
+
+        <p className="mt-2 max-w-4xl text-sm leading-relaxed text-[var(--ink-secondary)]">
+          {archonBlog.summary}
+        </p>
+
+        <div className="mt-5 grid grid-cols-2 gap-2.5 border-t border-[var(--border-hairline)] pt-4 sm:grid-cols-4">
+          {archonBlog.stats.map((stat) => (
+            <div
+              key={stat.label}
+              className="rounded-lg border border-[var(--border-hairline)] bg-[var(--bg-subtle)]/60 px-3 py-2.5"
+            >
+              <div className="font-mono-tech text-sm font-semibold text-[var(--ink-primary)]">
+                {stat.value}
+              </div>
+              <div className="mt-0.5 font-mono-tech text-[10.5px] text-[var(--ink-muted)]">
+                {stat.label}
+              </div>
+            </div>
+          ))}
         </div>
       </div>
 

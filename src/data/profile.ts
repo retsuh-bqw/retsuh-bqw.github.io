@@ -115,6 +115,7 @@ export interface ExperienceItem {
   category: 'work' | 'education'
   highlights: string[]
   tags?: string[]
+  links?: { label: string; url: string }[]
 }
 
 export const PROFILE = {
@@ -435,6 +436,12 @@ export const GRAPH_NODES: GraphNode[] = [
     takeaway:
       'Converging scalable egocentric data infrastructure, omni-modal physical execution (S1), and long-horizon agentic orchestration (S2).',
     metrics: 'HKU Ph.D. & Archon Robotics',
+    links: [
+      {
+        label: 'Archon Blog',
+        url: 'https://www.archon.tech/research/experience-engineered',
+      },
+    ],
     isMilestone: true,
   },
 ]
@@ -865,6 +872,19 @@ export const RESEARCH_VISION = {
   title: 'From Human-Centric Scaling to Agentic Whole-Body Intelligence',
   thesis:
     'Frontier reasoning models are rapidly acquiring long-horizon planning, self-correction, and native robot-use capabilities — yet physical deployment remains bottlenecked by costly teleoperation and narrow low-level policies. My vision bridges both ends: scaling human-centric video data as the foundation for an omni-modal instruction-following System 1, paired with an agentic System 2 for generalizable, real-time whole-body robotics.',
+  archonBlog: {
+    label: 'Featured Technical Blog · Archon Robotics (Nov 2026)',
+    title: 'Experience, Engineered: Whole-Body Human and Robot Experience You Can Steer, Search, and Trust',
+    url: 'https://www.archon.tech/research/experience-engineered',
+    summary:
+      'Introduces the whole-body data platform behind Archon Robotics’ humanoid foundation models: moving beyond raw volume to complete whole-body capture, semantic tagging & retrieval, controllable scene/task distributions, and evaluation-driven closed-loop collection routed to the right learning method.',
+    stats: [
+      { value: '≥ 10K hrs/wk', label: 'Weekly Output' },
+      { value: '> 20K', label: 'Task Coverage' },
+      { value: '≥ 50', label: 'Scenes per Task' },
+      { value: '> 90% · < 30m', label: 'Usable · QC Loop' },
+    ],
+  },
   egonomyHighlight: {
     label: 'Empirical Foundation · ByteDance Seed (2025–2026)',
     title: 'Scaling & Transferability Laws of Human-Robot Co-Training',
@@ -935,9 +955,15 @@ export const EXPERIENCES: ExperienceItem[] = [
     location: 'Shanghai / Remote',
     category: 'work',
     highlights: [
-      'Leading pre-training architecture and scalable data infrastructure for generalist embodied foundation models.',
+      'Leading pre-training architecture and scalable whole-body human & robot data infrastructure for generalist humanoid foundation models.',
     ],
-    tags: ['Pre-training', 'Data Infra', 'Foundation Models'],
+    tags: ['Pre-training', 'Whole-Body Data Platform', 'Foundation Models'],
+    links: [
+      {
+        label: 'Blog: Experience, Engineered',
+        url: 'https://www.archon.tech/research/experience-engineered',
+      },
+    ],
   },
   {
     id: 'hku-phd',

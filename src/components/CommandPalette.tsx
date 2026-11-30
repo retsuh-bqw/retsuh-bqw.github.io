@@ -125,6 +125,20 @@ export function CommandPalette({
         },
       },
       {
+        id: 'act-archon-blog',
+        group: 'Actions',
+        label: 'Read Blog: Experience, Engineered (Archon Robotics)',
+        meta: 'Blog · Nov 2026',
+        keywords: 'archon blog experience engineered data platform whole-body',
+        icon: 'external',
+        run: () =>
+          window.open(
+            'https://www.archon.tech/research/experience-engineered',
+            '_blank',
+            'noopener,noreferrer'
+          ),
+      },
+      {
         id: 'act-scholar',
         group: 'Actions',
         label: 'Open Google Scholar Profile',
