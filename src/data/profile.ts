@@ -812,8 +812,6 @@ export const PUBLICATIONS: Publication[] = [
     metrics: paperMetrics('srformer'),
     links: {
       code: 'https://github.com/retsuh-bqw/SRFormer-Text-Det',
-      video:
-        'https://underline.io/lecture/91752-srformer-text-detection-transformer-with-incorporated-segmentation-and-regression',
     },
     bibtex: `@inproceedings{bu2024srformer,
   title     = {SRFormer: Empowering Regression-Based Text Detection Transformer with Segmentation},
@@ -1119,19 +1117,6 @@ export const TALKS: TalkItem[] = [
     videoUrl: 'https://event.baai.ac.cn/live/1032',
     eventUrl: 'https://event.baai.ac.cn/activities/864',
     publicationId: 'clover',
-  },
-  {
-    id: 'aaai24-srformer',
-    title: 'SRFormer: Text Detection Transformer with Incorporated Segmentation and Regression',
-    venue: 'AAAI 2024 · Vancouver',
-    date: 'Feb 2024',
-    platform: 'Underline',
-    duration: 'Conference Presentation',
-    summary:
-      'Official AAAI 2024 conference talk on empowering DETR-based scene text detection with synergistic segmentation supervision.',
-    videoUrl:
-      'https://underline.io/lecture/91752-srformer-text-detection-transformer-with-incorporated-segmentation-and-regression',
-    publicationId: 'srformer',
   },
 ]
 
