@@ -1,59 +1,59 @@
 {
   "updatedAt": "2026-11-30",
   "totals": {
-    "citations": 2221,
+    "citations": 2694,
     "stars": 5632,
     "hfDownloads": 1753398
   },
   "papers": {
     "wholebodyvla": {
-      "citations": 52,
+      "citations": 86,
       "stars": 588
     },
     "univla": {
-      "citations": 411,
+      "citations": 613,
       "stars": 1146,
       "downloads": 11470
     },
     "agibot-world": {
-      "citations": 396,
+      "citations": 480,
       "stars": 3235,
       "downloads": 1740922
     },
     "robodual": {
-      "citations": 85,
+      "citations": 105,
       "stars": 109
     },
     "clover": {
-      "citations": 80,
+      "citations": 91,
       "stars": 136
     },
     "mpi": {
-      "citations": 66,
+      "citations": 76,
       "stars": 119
     },
     "ams": {
-      "citations": 30,
+      "citations": 37,
       "stars": 214
     },
     "chi0": {
-      "citations": 15,
+      "citations": 25,
       "stars": 455
     },
     "elm": {
-      "citations": 102,
+      "citations": 109,
       "stars": 209
     },
     "srformer": {
-      "citations": 33,
+      "citations": 35,
       "stars": 70
     },
     "frequency-bias": {
-      "citations": 32,
+      "citations": 35,
       "stars": 20
     },
     "agentcoder": {
-      "citations": 570,
+      "citations": 648,
       "stars": 390
     }
   }

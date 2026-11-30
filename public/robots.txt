@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://retsuh-bqw.github.io/sitemap.xml
