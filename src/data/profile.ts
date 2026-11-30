@@ -110,6 +110,8 @@ export interface ExperienceItem {
   period: string
   role: string
   org: string
+  logo: string
+  logoDark?: string
   location: string
   advisor?: string
   category: 'work' | 'education'
@@ -952,6 +954,8 @@ export const EXPERIENCES: ExperienceItem[] = [
     period: 'Apr 2026 — Present',
     role: 'Research Scientist · Pre-training & Data Infra',
     org: 'Archon Robotics',
+    logo: './images/archon-logo-light.png',
+    logoDark: './images/archon-logo-dark.png',
     location: 'Shanghai / Remote',
     category: 'work',
     highlights: [
@@ -970,6 +974,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     period: 'Oct 2025 — Present',
     role: 'Ph.D. Student · School of Computing and Data Science',
     org: 'The University of Hong Kong (HKU)',
+    logo: './images/logos/hku.png',
     location: 'Hong Kong',
     advisor: 'Advised by Prof. Hongyang Li & Prof. Yi Ma',
     category: 'education',
@@ -983,6 +988,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     period: 'Jun 2025 — Apr 2026',
     role: 'Human Data Scaling & Pre-training',
     org: 'ByteDance Seed',
+    logo: './images/logos/bytedance-seed.svg',
     location: 'Shanghai',
     advisor: 'Supervisor: Prof. Zhihao Fan',
     category: 'work',
@@ -997,6 +1003,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     period: 'Sep 2023 — Present',
     role: 'Research Intern · Robotic Manipulation',
     org: 'OpenDriveLab @ Shanghai AI Lab',
+    logo: './images/logos/opendrivelab.png',
     location: 'Shanghai',
     advisor: 'Supervisor: Prof. Hongyang Li',
     category: 'work',
@@ -1011,6 +1018,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     period: 'Sep 2023 — Jun 2025',
     role: 'Ph.D. Student · Wu Wenjun AI Honorary Doctoral Class',
     org: 'Shanghai Jiao Tong University (SJTU)',
+    logo: './images/logos/sjtu.png',
     location: 'Shanghai',
     category: 'education',
     highlights: [
@@ -1022,6 +1030,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     period: 'Jan 2023 — Aug 2023',
     role: 'Research Assistant · Scene Text Detection',
     org: 'HKUST',
+    logo: './images/logos/hkust.svg',
     location: 'Hong Kong',
     advisor: 'Supervisor: Dr. Sungrae Park',
     category: 'work',
@@ -1034,6 +1043,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     period: 'Apr 2022 — Sep 2022',
     role: 'Research Assistant · Adversarial Machine Learning',
     org: 'The University of Hong Kong (HKU)',
+    logo: './images/logos/hku.png',
     location: 'Hong Kong',
     advisor: 'Supervisor: Prof. Heming Cui',
     category: 'work',
@@ -1046,6 +1056,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     period: 'Sep 2019 — Jun 2023',
     role: 'B.E. in Automation (AI Focused)',
     org: 'Huazhong University of Science and Technology (HUST)',
+    logo: './images/logos/hust.png',
     location: 'Wuhan',
     category: 'education',
     highlights: [

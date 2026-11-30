@@ -85,7 +85,7 @@ export function App() {
         />
         <VisionSection />
         <TalksSection onJumpToPublication={handleJumpToPublication} />
-        <ExperienceAndService />
+        <ExperienceAndService dark={dark} />
       </main>
 
       <footer className="border-t border-[var(--border-hairline)] py-10">
