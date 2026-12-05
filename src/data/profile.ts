@@ -956,7 +956,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     org: 'Archon Robotics',
     logo: './images/archon-logo-light.png',
     logoDark: './images/archon-logo-dark.png',
-    location: 'Shanghai / Remote',
+    location: 'Shanghai',
     category: 'work',
     highlights: [
       'Leading pre-training architecture and scalable whole-body human & robot data infrastructure for generalist humanoid foundation models.',
