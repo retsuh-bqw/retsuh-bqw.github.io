@@ -990,7 +990,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     org: 'ByteDance Seed',
     logo: './images/logos/bytedance-seed.svg',
     location: 'Shanghai',
-    advisor: 'Supervisor: Prof. Zhihao Fan',
+    advisor: 'Supervisor: Dr. Zhihao Fan',
     category: 'work',
     highlights: [
       'Engineered 100K+ hour egocentric human data pipelines and co-developed pretrained Vision-Language-Action models.',
